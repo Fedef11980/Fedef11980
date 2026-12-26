@@ -27,6 +27,6 @@
 </a>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Fedef11980&show_icons=true&theme=dracula" height="150" alt="Estadísticas de GitHub" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Fedef11980&layout=compact&theme=dracula" height="150" alt="Lenguajes más usados" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Fedef11980&theme=dracula" height="150" alt="Estadísticas de GitHub" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Fedef11980&theme=dracula" height="150" alt="Lenguajes más usados" />
 </p>
